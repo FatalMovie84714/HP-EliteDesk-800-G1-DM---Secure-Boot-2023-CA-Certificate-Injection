@@ -6,6 +6,6 @@ Alternatively, README2.md describes using 'HPElitedesk800G1.ps1'.
 
 Both are intended to accomplish the same task. 
 
-README2.md describes how 'HPElitedesk800G1.ps1' is run twice.
+README1.md describes how the task is split by running 'PHASE_1_PREPARE.ps1' and then running 'PHASE_2_FLASH.ps1'.
 
-README1.md describes how the same task is split between 'PHASE_1_PREPARE.ps1' and 'PHASE_2_FLASH.ps1'.
+README2.md describes how the task is accomplished by running 'HPElitedesk800G1.ps1' twice.
